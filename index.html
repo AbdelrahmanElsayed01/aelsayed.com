@@ -42,7 +42,7 @@
   <div class="scroll center" data-scroll>
     <div class="wrap row" style="gap:48px;align-items:center">
       <div class="col" style="flex:1 1 520px;min-width:0;gap:28px">
-        <span class="label">Junior Software Engineer · Eindhoven</span>
+        <span class="label">Junior Software Engineer</span>
         <h1 class="hero-name">Abdelrahman Elsayed</h1>
         <p class="lead">This is my personal space where I like to talk about or share my work.</p>
         <div class="row" style="gap:12px">
@@ -83,23 +83,41 @@
               <article class="side front">
                 <div class="shot" aria-hidden="true">
                   <div class="dotsrow"><i></i><i></i><i></i></div>
-                  <div class="bars"><i style="height:38%"></i><i style="height:62%"></i><i style="height:48%"></i><i class="hi" style="height:86%"></i><i style="height:70%"></i><i style="height:54%"></i></div>
+                  <svg class="chart" viewBox="0 0 280 150" role="presentation">
+                    <line x1="0" y1="140" x2="280" y2="140" stroke="#BFC4D6" stroke-width="1"/>
+                    <line x1="0" y1="95" x2="280" y2="95" stroke="#BFC4D6" stroke-width="1" stroke-dasharray="3 5"/>
+                    <line x1="0" y1="50" x2="280" y2="50" stroke="#BFC4D6" stroke-width="1" stroke-dasharray="3 5"/>
+                    <path d="M10 128 L60 118 L110 112 L160 92 L210 78 L262 40 L262 140 L10 140 Z" fill="#BECBFF" opacity=".45"/>
+                    <polyline points="10,128 60,118 110,112 160,92 210,78 262,40" fill="none" stroke="#0D0CB5" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+                    <circle cx="10" cy="128" r="4" fill="#0D0CB5"/><circle cx="60" cy="118" r="4" fill="#0D0CB5"/><circle cx="110" cy="112" r="4" fill="#0D0CB5"/><circle cx="160" cy="92" r="4" fill="#0D0CB5"/><circle cx="210" cy="78" r="4" fill="#0D0CB5"/>
+                    <circle cx="262" cy="40" r="11" fill="none" stroke="#C82121" stroke-width="2" opacity=".5" class="pulse"/>
+                    <circle cx="262" cy="40" r="6" fill="#C82121"/>
+                    <text x="10" y="18" font-family="'JetBrains Mono', monospace" font-size="11" fill="#4A4C8F">BENCH PRESS · WEEKLY</text>
+                  </svg>
+                  <div class="prbadge">NEW PR</div>
+                  <div class="dbwrap">
+                    <div class="dumbbell">
+                      <span class="bar"></span><span class="grip"></span>
+                      <span class="plate p1" style="transform:translateX(48px) rotateY(90deg)"></span><span class="plate p2" style="transform:translateX(56px) rotateY(90deg)"></span><span class="plate p3" style="transform:translateX(64px) rotateY(90deg)"></span>
+                      <span class="plate p1" style="transform:translateX(-48px) rotateY(90deg)"></span><span class="plate p2" style="transform:translateX(-56px) rotateY(90deg)"></span><span class="plate p3" style="transform:translateX(-64px) rotateY(90deg)"></span>
+                    </div>
+                  </div>
                 </div>
-                <span class="mono" style="font-size:13px;color:var(--accent)">FULL-STACK · IN PROGRESS</span>
+                <span class="mono" style="font-size:13px;color:var(--accent)">In Progress</span>
                 <h3 class="display" style="font-size:24px;line-height:1.2">RepUp</h3>
-                <p style="margin:0;color:var(--muted);font-size:16px">A workout tracker that tells you what to lift next. RepUp came from my own need for an app to track the progress of my workouts.</p>
+                <p style="margin:0;color:var(--muted);font-size:16px">RepUp emerged from my need for an app to help me track the progress of my workouts.</p>
                 <button type="button" class="smallpill" data-flip>Details
                   <svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 15-6.7L21 8M21 3v5h-5"/></svg></button>
               </article>
               <article class="side back" aria-hidden="true">
-                <span class="mono" style="font-size:13px;color:#BECBFF">RepUp · Details</span>
-                <h3 class="display" style="font-size:24px">Progressive overload, coached</h3>
-                <p style="margin:0;color:var(--soft);font-size:16px">Log sets fast and get the next weight and reps suggested for you. RepUp flags plateaus and PRs, charts estimated 1RM per exercise, tracks weekly sets per muscle and keeps working offline, syncing when you're back online. A .NET 10 API on PostgreSQL with JWT auth and xUnit tests, an Expo app for iOS, Android and web, and Azure infrastructure in Bicep, deployed through GitHub Actions.</p>
+                <span class="mono" style="font-size:13px;color:#BECBFF">In Progress · Details</span>
+                <h3 class="display" style="font-size:24px">RepUP</h3>
+                <p style="margin:0;color:var(--soft);font-size:16px">When I started hitting the gym again after a while of being away, I struggled with keeping track of my workout progress. That's when I decided to build something to help me with this and this I keep my skills as a software engineer up to date so it was two birds one stone.</p>
                 <div class="row" style="gap:8px">
-                  <span class="tag">C# / .NET 10</span><span class="tag">PostgreSQL</span><span class="tag">React Native</span><span class="tag">TypeScript</span><span class="tag">Azure · Bicep</span><span class="tag">GitHub Actions</span>
+                  <span class="tag">C#</span><span class="tag">React</span><span class="tag">Azure</span><span class="tag">PostgreSQL</span>
                 </div>
                 <div class="row" style="margin-top:auto;gap:8px 20px;align-items:center">
-                  <a href="https://github.com/AbdelrahmanElsayed01/repup" target="_blank" rel="noopener noreferrer">Source</a>
+                  <span class="soon" aria-disabled="true" title="Coming soon">Live demo<span class="soonpill">COMING SOON</span></span>
                   <button type="button" class="smallpill" data-flip>Back</button>
                 </div>
               </article>
@@ -120,14 +138,14 @@
         <div class="col" style="flex:1 1 420px;min-width:0;gap:20px">
           <div class="col" style="gap:4px">
             <span class="mono" style="font-size:13px;color:var(--accent)" id="internDate">GRADUATION INTERNSHIP · FEBRUARY – JULY 2026</span>
-            <h3 class="display" style="font-size:clamp(28px,3vw,40px);letter-spacing:-.02em">SITS | TRAXION</h3>
+            <h3 class="display" style="font-size:clamp(28px,3vw,40px);letter-spacing:-.02em">SITS</h3>
           </div>
           <div class="tabs" role="tablist" aria-label="Internship work">
             <button type="button" role="tab" aria-selected="true" data-tab="hours">Hour-booking automation</button>
             <button type="button" role="tab" aria-selected="false" data-tab="iam">IAM monitoring</button>
           </div>
           <div data-panel="hours" class="col" style="gap:20px">
-            <p style="margin:0;color:var(--ink2)">Each sprint, 20 engineers spent about 30 minutes re-entering hours from a team-lead spreadsheet into AFAS — roughly 10 hours of team capacity, and easy to get wrong. I designed and built an Azure Durable Functions orchestrator (C# / .NET 8), triggered from a Run button in Teams, that does it end to end.</p>
+            <p style="margin:0;color:var(--ink2)">Each sprint, 20 engineers spent about 30 minutes re-entering hours from a manually created spreadsheet into AFAS — roughly 11 hours of team capacity wasted, and easy to get wrong. I designed and built a solution that automates the vast majority of the process cutting down the process to about 30 minutes overall.</p>
             <div class="stepbox" aria-live="polite"><span class="mono" id="stepHead"></span><span id="stepBody"></span></div>
           </div>
           <div data-panel="iam" class="col" style="gap:20px" hidden>
@@ -156,17 +174,17 @@
           <div class="floaty">
             <div class="diploma" data-tilt>
               <div class="seal" aria-hidden="true">HBO</div>
-              <span class="mono" style="font-size:13px;color:#BECBFF">September 2021 – July 2026</span>
+              <span class="mono" style="font-size:13px;color:#BECBFF">September 2021 - July 2026</span>
               <h3 class="display" style="font-size:clamp(26px,2.8vw,36px);line-height:1.12;letter-spacing:-.02em;max-width:80%">Bachelor ICT &amp; Communication</h3>
               <span style="font-size:18px;color:var(--soft)">Fontys University of Applied Sciences, Eindhoven</span>
-              <p style="margin:8px 0 0;color:#BECBFF;font-size:16px">Majored in software engineering, with one semester in cyber security and a minor in AI.</p>
+              <p style="margin:8px 0 0;color:#BECBFF;font-size:16px">Majored in software engineering, one semester in cyber security and a minor in AI.</p>
             </div>
           </div>
         </div>
         <div class="col" style="flex:1 1 360px;min-width:0;gap:28px">
           <ol class="timeline">
             <li><div class="rail"><span class="dot"></span><span class="ln"></span></div><div class="body"><span class="mono" style="font-size:13px;color:var(--muted)">September 2021</span><div style="font-weight:600">Started at Fontys</div></div></li>
-            <li><div class="rail"><span class="dot"></span><span class="ln"></span></div><div class="body"><span class="mono" style="font-size:13px;color:var(--muted)">September 2024</span><div style="font-weight:600">Third-year internship at SITS | Traxion</div></div></li>
+            <li><div class="rail"><span class="dot"></span><span class="ln"></span></div><div class="body"><span class="mono" style="font-size:13px;color:var(--muted)">September 2024</span><div style="font-weight:600">Third year internship at SITS | Traxion</div></div></li>
             <li><div class="rail"><span class="dot acc"></span><span class="ln"></span></div><div class="body"><span class="mono" style="font-size:13px;color:var(--muted)">February 2026</span><div style="font-weight:600">Graduation internship at SITS | Traxion</div></div></li>
             <li><div class="rail"><span class="dot fill"></span></div><div><span class="mono" style="font-size:13px;color:var(--muted)">July 2026</span><div style="font-weight:600">Graduated — HBO ICT &amp; Communication</div></div></li>
           </ol>
@@ -187,19 +205,31 @@
       <div class="col" style="flex:1 1 560px;min-width:0;gap:20px">
         <span class="label">04 — Contact</span>
         <h2 class="contact-title"><span style="color:var(--accent)">Interested?</span> Please, reach out.</h2>
-        <p style="margin:0;color:var(--ink2);max-width:520px">Open to junior software engineering, cloud, DevOps and AI roles.</p>
+        <p style="margin:0;color:var(--ink2);max-width:520px">Open to junior software engineering, Cloud, DevOps, AI roles</p>
       </div>
       <div class="links">
         <a href="mailto:abdelrahmanelsayed197@gmail.com">abdelrahmanelsayed197@gmail.com</a>
         <a href="https://www.linkedin.com/in/abdelrahman-elsayed-8671752b7" target="_blank" rel="noopener noreferrer">LinkedIn</a>
         <a href="https://github.com/AbdelrahmanElsayed01" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <!-- Add cv.pdf to the site folder, then uncomment:
-        <a href="cv.pdf" target="_blank" rel="noopener">Download CV</a>
-        -->
+        <div class="cvrow"><span style="margin-right:auto">CV</span>
+          <button type="button" class="cvbtn" id="cvView"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>View</button>
+          <a class="cvbtn solid" href="cv.pdf" download="Abdelrahman-Elsayed-CV.pdf"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M6 11l6 6 6-6M4 21h16"/></svg>Download</a>
+        </div>
       </div>
     </div>
   </div>
 </section>
+
+<div class="cvmodal" id="cvModal" role="dialog" aria-modal="true" aria-label="CV" hidden>
+  <div class="cvpanel">
+    <div class="cvbar">
+      <span style="margin-right:auto">CV — Abdelrahman Elsayed</span>
+      <a class="cvbtn solid" href="cv.pdf" download="Abdelrahman-Elsayed-CV.pdf">Download</a>
+      <button type="button" class="cvclose" id="cvClose" aria-label="Close CV"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+    </div>
+    <iframe id="cvFrame" title="CV PDF"></iframe>
+  </div>
+</div>
 
 <footer class="bottom">
   <div class="counter" style="display:flex;align-items:baseline;gap:14px"><span><b id="count">01</b> / 05</span><span style="color:var(--muted)" id="curLabel">Intro</span></div>
