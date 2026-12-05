@@ -226,8 +226,8 @@
   /* ---------- CV viewer ---------- */
   var cvOpen = false, cvModal = $('#cvModal'), cvFrame = $('#cvFrame'), cvView = $('#cvView');
   function openCv() {
-    if (window.innerWidth < 760) { window.open('cv.pdf', '_blank', 'noopener'); return; }
-    if (!cvFrame.getAttribute('src')) cvFrame.setAttribute('src', 'cv.pdf');
+    if (window.innerWidth < 760) { window.open('Abdelrahman%20Elsayed%27s%20CV.pdf', '_blank', 'noopener'); return; }
+    if (!cvFrame.getAttribute('src')) cvFrame.setAttribute('src', 'Abdelrahman%20Elsayed%27s%20CV.pdf');
     cvModal.hidden = false; cvOpen = true; $('#cvClose').focus();
   }
   function closeCv() { cvModal.hidden = true; cvOpen = false; cvView.focus(); }
