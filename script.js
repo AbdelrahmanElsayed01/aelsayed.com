@@ -3,11 +3,11 @@
   var SLIDES = ['Intro', 'Side projects', 'Internships', 'Education', 'Contact'];
   var HASHES = ['intro', 'projects', 'internships', 'education', 'contact'];
   var STEPS = [
-    { n: '01', t: 'Read the sheet', d: 'Reads the team lead’s hour-booking table from OneDrive through the Microsoft Graph API.' },
+    { n: '01', t: 'Read the sheet', d: 'Reads the hour-booking spreadsheet from OneDrive through the Microsoft Graph API.' },
     { n: '02', t: 'Check availability', d: 'One bulk AFAS GetConnector call fetches existing bookings, so each engineer’s free hours are known up front.' },
-    { n: '03', t: 'Schedule hours', d: 'Greedy two-phase scheduling: fill days up to 8 h first, and only overflow up to 12 h when there is no other room.' },
-    { n: '04', t: 'Book in AFAS', d: 'Each scheduled slice is booked through the AFAS PtRealization UpdateConnector.' },
-    { n: '05', t: 'Report status', d: 'Writes Success, Failed or Unschedulable back per row, so a re-run only retries what didn’t land.' }
+    { n: '03', t: 'Schedule hours', d: 'The scheduling algorithm distributes the worked hours by each engineer according to a pre-defined set of rules.' },
+    { n: '04', t: 'Book in AFAS', d: 'Each scheduled task is booked through the AFAS PtRealization UpdateConnector.' },
+    { n: '05', t: 'Report status', d: 'Report the final status of each booking made' }
   ];
   var LAYERS = [
     { n: '01', t: 'Onboard machines', d: 'Azure Arc brings on-premises and non-Azure VMs into Azure, so every IAM server is monitored the same way as Azure VMs.' },
@@ -78,6 +78,7 @@
   }
   var last = 0;
   stage.addEventListener('wheel', function (e) {
+    if (cvOpen) return;
     if (Math.abs(e.deltaY) < 14) return;
     var dir = e.deltaY > 0 ? 1 : -1;
     if (!canLeave(e.target, dir)) return;
@@ -86,6 +87,7 @@
     last = now; go(cur + dir);
   }, { passive: true });
   stage.addEventListener('keydown', function (e) {
+    if (cvOpen) { if (e.key === 'Escape') closeCv(); return; }
     if (e.target.closest('input,textarea')) return;
     var k = e.key;
     if (k === 'ArrowDown' || k === 'PageDown' || k === 'ArrowRight') { e.preventDefault(); go(cur + 1); }
@@ -98,7 +100,7 @@
     var t = e.touches[0]; ty = t ? { x: t.clientX, y: t.clientY, target: e.target } : null;
   }, { passive: true });
   stage.addEventListener('touchend', function (e) {
-    if (!ty) return;
+    if (!ty || cvOpen) return;
     var t = e.changedTouches[0]; if (!t) return;
     var dy = ty.y - t.clientY, dx = ty.x - t.clientX, target = ty.target;
     ty = null;
@@ -217,9 +219,21 @@
       var id = t.dataset.tab;
       $$('[data-tab]').forEach(function (o) { o.setAttribute('aria-selected', o === t ? 'true' : 'false'); });
       $$('[data-panel]').forEach(function (p) { p.hidden = p.dataset.panel !== id; });
-      $('#internDate').textContent = id === 'hours' ? 'GRADUATION INTERNSHIP · FEBRUARY – JULY 2026' : 'INTERNSHIP · SEPTEMBER 2024 – JANUARY 2025';
+      $('#internDate').textContent = id === 'hours' ? 'GRADUATION INTERNSHIP · FEBRUARY – JULY 2026' : 'SEPTEMBER 2024 – JANUARY 2025';
     });
   });
+
+  /* ---------- CV viewer ---------- */
+  var cvOpen = false, cvModal = $('#cvModal'), cvFrame = $('#cvFrame'), cvView = $('#cvView');
+  function openCv() {
+    if (window.innerWidth < 760) { window.open('cv.pdf', '_blank', 'noopener'); return; }
+    if (!cvFrame.getAttribute('src')) cvFrame.setAttribute('src', 'cv.pdf');
+    cvModal.hidden = false; cvOpen = true; $('#cvClose').focus();
+  }
+  function closeCv() { cvModal.hidden = true; cvOpen = false; cvView.focus(); }
+  cvView.addEventListener('click', openCv);
+  $('#cvClose').addEventListener('click', closeCv);
+  cvModal.addEventListener('click', function (e) { if (e.target === cvModal) closeCv(); });
 
   renderSteps();
   applyParallax();
